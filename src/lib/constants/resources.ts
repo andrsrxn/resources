@@ -85,6 +85,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             tags: ['Minimalistic', 'Clean', 'Modern', 'Web design', 'Interactive'],
           },
           {
+            title: 'Call To Inspiration',
+            url: 'https://calltoinspiration.com/',
+            favicon: '/favicons/call-to-inspiration.webp',
+            tags: ['Components', 'Motion', 'UI', 'By Category', 'Sections'],
+          },
+          {
             title: 'Land Book',
             url: 'https://land-book.com',
             favicon: '/favicons/land-book.webp',
@@ -138,6 +144,13 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             url: 'https://viewport-ui.design',
             favicon: '/favicons/viewport-ui.webp',
             tags: ['Web design', 'Mobile app', 'Motion', 'UX', 'Interactions'],
+            inverted: true,
+          },
+          {
+            title: 'UIverse',
+            url: 'https://uiverse.io/',
+            favicon: '/favicons/uiverse.webp',
+            tags: ['Components', 'Random', 'Loaders', 'Buttons', 'Cards', 'Patterns'],
             inverted: true,
           },
           {
@@ -254,6 +267,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             url: 'https://www.boardui.com/components',
             favicon: '/favicons/board-ui.webp',
             tags: ['Modern', 'Clean', 'Blocks', 'Dashboard', 'Design system', 'Components'],
+          },
+          {
+            title: 'OrganUI',
+            url: 'https://organui.com',
+            favicon: '/favicons/organui.webp',
+            tags: ['Human', 'Clinical', 'Interactive', '3D', 'Molecular'],
           },
           {
             title: 'Drawably',
@@ -564,6 +583,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             favicon: '/favicons/outpace-avatars.webp',
           },
           {
+            title: 'Winkfold',
+            url: 'https://winkfold.akoder.xyz/',
+            favicon: '/favicons/winkfold.webp',
+            tags: ['Animated', 'Avatars', 'Minimalistic', 'Faces', 'Toon'],
+          },
+          {
             title: 'Bencho Sounds',
             url: 'https://bencho.dev/sounds',
             favicon: '/favicons/bencho-sounds.webp',
@@ -592,6 +617,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             url: 'https://hextaui.com/docs/video-player',
             favicon: '/favicons/hextaui-video-player.webp',
             tags: ['UI', 'Controls', 'Accesibility'],
+          },
+          {
+            title: 'Oxyn Space',
+            url: 'https://oxyn.space/',
+            favicon: '/favicons/oxyn-space.webp',
+            tags: ['Loaders', 'Animated', 'Minimal', 'UI'],
           },
           {
             title: 'Liquid Glass',
@@ -725,6 +756,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             favicon: '/favicons/ondine.webp',
           },
           {
+            title: 'Pele',
+            tags: ['Mermaid alternative', 'Diagrams', 'Flowcharts', 'Markdown'],
+            url: 'https://pele.run/',
+            favicon: '/favicons/pele.webp',
+          },
+          {
             title: 'TanStack Charts',
             tags: ['Data visualization', 'Advanced'],
             url: 'https://tanstack.com/charts/catalog',
@@ -738,11 +775,16 @@ export const RESOURCES: Record<string, ResourceGroup> = {
           },
           {
             title: 'Lightweight charts',
-            tags: ['Financial charts', 'Data visualization', 'Zoomable'],
+            tags: ['Financial', 'Data visualization', 'Zoomable'],
             url: 'https://tradingview.github.io/lightweight-charts',
             favicon: '/favicons/lightweight-charts.webp',
           },
-
+          {
+            title: 'Liveline',
+            tags: ['Real-time', 'Data visualization', 'Financial', 'Prediction'],
+            url: 'https://benji.org/liveline',
+            favicon: '/favicons/lightweight-charts.webp',
+          },
           {
             title: 'React Flow',
             tags: ['Diagrams', 'Editor', 'Workflow', 'Nodes', 'Graph'],
@@ -806,6 +848,18 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             tags: ['Permission handling', 'Framework agnostic', 'Client side', 'Server side'],
             url: 'https://permix.letstri.dev',
             favicon: '/favicons/permix.webp',
+          },
+          {
+            title: 'Trellis UI',
+            tags: ['Layout', 'Fractal', 'Drag and Drop', 'Panels'],
+            url: 'https://trellisui.com/',
+            favicon: '/favicons/trellis-ui.webp',
+          },
+          {
+            title: 'PDFX',
+            tags: ['Generator', 'React', 'UI', 'Components', 'Themable'],
+            url: 'https://getpdfx.dev',
+            favicon: '/favicons/pdfx.webp',
           },
           {
             title: 'Lorca',
@@ -951,6 +1005,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             tags: ['Videos', 'Ads', 'Product', 'Marketing'],
           },
           {
+            title: 'East Asian Graphic Archive',
+            url: 'https://eastasiangraphicsarchive.com/',
+            favicon: '/favicons/east-asian-graphic-archive.webp',
+            tags: ['Posters', 'Packaging', 'Composition', 'Print', 'Layout', 'Books'],
+          },
+          {
             title: 'DesignEng.Tools',
             url: 'https://www.designeng.tools/',
             favicon: '/favicons/designengtools.webp',
@@ -965,6 +1025,7 @@ export const RESOURCES: Record<string, ResourceGroup> = {
               'Playbooks',
             ],
           },
+
           {
             title: 'Appicons Store',
             url: 'https://www.appicons.store/',
@@ -982,6 +1043,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             url: 'https://appllama.io/',
             favicon: '/favicons/appllama.webp',
             tags: ['Onboarding', 'Paywall', 'Screens', 'Mobile', 'Modern'],
+          },
+          {
+            title: 'Artiry',
+            url: 'https://artiry.com/',
+            favicon: '/favicons/artiry.webp',
+            tags: ['Classic', 'Paintings', 'Famous artworks', 'People', 'Landscapes', 'Animals'],
           },
         ],
       },
@@ -1024,7 +1091,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             favicon: '/favicons/tabler-icons.webp',
             tags: ['Outline', 'Filled', 'Logos'],
           },
-
+          {
+            title: 'Kubaai Icons',
+            url: 'https://icons.kubai.design/',
+            favicon: '/favicons/kubaai-icons.webp',
+            tags: ['Two-tone', 'Animated', 'Line', 'Motion'],
+          },
           {
             title: 'Isocons',
             url: 'https://www.isocons.app',
@@ -2055,6 +2127,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             tags: ['AI', 'Tools', 'Browser', 'Open-source', 'Speech', 'Remover', 'Generators'],
           },
           {
+            title: 'DBDelve',
+            url: 'https://dbdelve.github.io/',
+            favicon: '/favicons/dbdelve.webp',
+            tags: ['Database', 'DBeaver alternative', 'Open-source', 'Client', 'SQL', 'Engines'],
+          },
+          {
             title: 'PitchHut',
             url: 'https://www.pitchhut.com',
             favicon: '/favicons/pitchhut.webp',
@@ -2073,6 +2151,30 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             favicon: '/favicons/voicebox.webp',
           },
           {
+            title: 'hCaptcha',
+            url: 'https://www.hcaptcha.com/',
+            favicon: '/favicons/hcaptcha.webp',
+            tags: ['Forms', 'Security', 'Privacy', 'Bot', 'Protection'],
+          },
+          {
+            title: 'EnvHush',
+            url: 'https://envhush.com/',
+            favicon: '/favicons/envhush.webp',
+            tags: ['Variables', 'Share', 'Encripted', 'Secure'],
+          },
+          {
+            title: 'WIPO Brand DB',
+            url: 'https://branddb.wipo.int/en/similarlogo?strategy=concept&sort=score%20desc&start=0&rows=60&asStructure=%7B%22boolean%22:%22AND%22,%22bricks%22:%5B%5D%7D&_=1797210677005',
+            favicon: '/favicons/wipo-brand-db.webp',
+            tags: ['Search', 'Logos', 'Similar', 'Concept', 'Shape', 'Color', 'Compare'],
+          },
+          {
+            title: 'Uncensored AI Free',
+            url: 'https://uncensored-ai-free.pages.dev/',
+            favicon: '/favicons/uncensored-ai-free.webp',
+            tags: ['AI', 'Open-source', 'Models', 'Local'],
+          },
+          {
             title: 'Clouflare Quick Tunnel',
             tags: ['Localhost', 'Share', 'Deploy', 'Server'],
             url: 'https://try.cloudflare.com/',
@@ -2083,6 +2185,24 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             tags: ['Open-source', 'AI', 'Agent', 'Local', 'Automation', 'Plugins'],
             url: 'https://github.com/juntaosun/ComeCut',
             favicon: '/favicons/comecut.webp',
+          },
+          {
+            title: 'TransferNow',
+            url: 'https://www.transfernow.net',
+            favicon: '/favicons/transfernow.webp',
+            tags: ['Files', 'Large', 'Secure'],
+          },
+          {
+            title: 'Shapeshifter',
+            url: 'https://shapeshifter.design/',
+            favicon: '/favicons/shapeshifter.webp',
+            tags: ['SVGs', 'Animation', 'Editor', 'Web', 'Icons'],
+          },
+          {
+            title: 'Squoosh',
+            url: 'https://squoosh.app/',
+            favicon: '/favicons/squoosh.webp',
+            tags: ['Images', 'Compress', 'Web', 'Size', 'Formats'],
           },
           {
             title: 'Audacity',
@@ -2288,6 +2408,22 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             favicon: '/favicons/devchallenges.webp',
           },
           {
+            title: 'Making Software',
+            tags: [
+              'Engineering',
+              'Process',
+              'Foundations',
+              'Pixels',
+              'Fonts',
+              'Network',
+              'AI',
+              '3D',
+              'Code',
+            ],
+            url: 'https://www.makingsoftware.com/',
+            favicon: '/favicons/making-software.webp',
+          },
+          {
             title: 'CoDrops',
             tags: ['Tutorials', ' Libraries', 'Motion', 'Animated', 'Modern'],
 
@@ -2323,6 +2459,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             url: 'https://didoesdigital.com/project/code-for-designers/',
             favicon: '/favicons/code-for-designers.webp',
             tags: ['Foundation', 'Guide', 'Web design', 'UX', 'UI'],
+          },
+          {
+            title: 'App Store Compliance',
+            url: 'https://mjmirza.github.io/app-store-compliance/',
+            favicon: '/favicons/app-store-compliance.webp',
+            tags: ['Apple', 'Android', 'Guide', 'Mobile app', 'App Store', 'Play Store'],
           },
           {
             title: 'Vocab',
