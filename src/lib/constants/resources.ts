@@ -1128,6 +1128,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             tags: ['Duotone', 'Clay', 'Fun', '3D', 'Glass', 'Chrome', 'Sketch', 'Retro'],
           },
           {
+            title: 'AppIcons',
+            url: 'https://appicons.co/ai-icons',
+            favicon: '/favicons/appicons.webp',
+            tags: ['AI', 'Logos', 'SVG', 'PNG', 'WebP'],
+          },
+          {
             title: 'The SVG',
             url: 'https://thesvg.org',
             favicon: '/favicons/the-svg.webp',
