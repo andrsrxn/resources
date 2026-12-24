@@ -1131,8 +1131,9 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             title: 'AppIcons',
             url: 'https://appicons.co/ai-icons',
             favicon: '/favicons/appicons.webp',
-            tags: ['AI', 'Logos', 'SVG', 'PNG', 'WebP'],
+            tags: ['AI', 'Providers', 'Logos', 'SVG', 'PNG', 'WebP'],
           },
+
           {
             title: 'The SVG',
             url: 'https://thesvg.org',
@@ -2125,6 +2126,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             url: 'https://envmanager.com/share',
             favicon: '/favicons/envmanager.webp',
             tags: ['Environment variables', 'Share', 'Security'],
+          },
+          {
+            title: 'AppIcons',
+            url: 'https://appicons.co/app-icon-generator',
+            favicon: '/favicons/appicons.webp',
+            tags: ['IOS', 'Generator', 'Mobile', 'Icon', 'XCode'],
           },
           {
             title: 'ShieldCN',
