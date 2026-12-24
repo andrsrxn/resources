@@ -2103,6 +2103,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
       general: {
         items: [
           {
+            title: 'BestJSON',
+            url: 'https://bestjson.com/',
+            favicon: '/favicons/bestjson.webp',
+            tags: ['JSON', 'Formatting', 'Validation'],
+          },
+          {
             title: 'Can I run AI',
             url: 'https://www.canirun.ai',
             favicon: '/favicons/can-i-run-ai.webp',
