@@ -1033,6 +1033,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
             tags: ['App icons', 'Icons', 'Premium'],
           },
           {
+            title: 'Open Graph Examples',
+            url: 'https://opengraphexamples.com/best-open-graph-examples/',
+            favicon: '/favicons/open-graph-examples.webp',
+            tags: ['OG', 'Images', 'Companies', 'Websites', 'Categories'],
+          },
+          {
             title: 'Prompt Motion',
             url: 'https://prompt-motion.com/',
             favicon: '/favicons/prompt-motion.webp',
