@@ -1,61 +1,62 @@
 {
-  "version": 1,
   "skills": {
     "accessibility": {
+      "computedHash": "",
       "source": "addyosmani/web-quality-skills",
-      "sourceType": "autoskills-registry",
-      "computedHash": "bffe3d08cfe92ebad63699f74ce29e35c19850ebfbf474c1463183cfe34d6a09"
+      "sourceType": "autoskills-registry"
     },
     "andrsrxn-icons": {
-      "source": "andrsrxn/icons",
-      "sourceType": "github",
+      "commit": "43539709441817f9266de6c13f8eb59aaa16f76f",
+      "computedHash": "c6c3730932d7fcc33c6aedade42306d1cb4401d0ae2beb42a96793555d651678",
       "skillPath": "skills/andrsrxn-icons/SKILL.md",
-      "computedHash": "99af4a421185b0f5b8a2d3262b949433e4bd58d8805458d349fcb6a3fcb9a791"
+      "source": "andrsrxn/icons",
+      "sourceType": "github"
     },
     "astro": {
+      "computedHash": "",
       "source": "astrolicious/agent-skills",
-      "sourceType": "autoskills-registry",
-      "computedHash": "2afd3a02edf4374598ce471dabb1ab5638851dbf7b82d0bb36f1019331eafb54"
+      "sourceType": "autoskills-registry"
     },
     "composition-patterns": {
+      "computedHash": "",
       "source": "vercel-labs/agent-skills",
-      "sourceType": "autoskills-registry",
-      "computedHash": "c124390cc3441844903ada94cb5820b23d922f2d0ad34e01e029e410197c8a32"
+      "sourceType": "autoskills-registry"
     },
     "frontend-design": {
+      "computedHash": "",
       "source": "anthropics/skills",
-      "sourceType": "autoskills-registry",
-      "computedHash": "82fb11a63fb1e35ee2469516ed02d54695f783115b1540c0e783197af4240a3a"
+      "sourceType": "autoskills-registry"
     },
     "nodejs-backend-patterns": {
+      "computedHash": "",
       "source": "wshobson/agents",
-      "sourceType": "autoskills-registry",
-      "computedHash": "710a5e6f83c46e8f6c43356df55c143a7375c4414559a581654ce51709138c55"
+      "sourceType": "autoskills-registry"
     },
     "nodejs-best-practices": {
+      "computedHash": "",
       "source": "sickn33/antigravity-awesome-skills",
-      "sourceType": "autoskills-registry",
-      "computedHash": "7361ab02fb6b09913e3bdd9cf61c629ed6c17de9485e6a781054e5d437ccfc29"
+      "sourceType": "autoskills-registry"
     },
     "react-best-practices": {
+      "computedHash": "",
       "source": "vercel-labs/agent-skills",
-      "sourceType": "autoskills-registry",
-      "computedHash": "502eb06700e2c3cb1bd7f710860528f72281320bd5171a2087b05a090b573dc1"
+      "sourceType": "autoskills-registry"
     },
     "seo": {
+      "computedHash": "",
       "source": "addyosmani/web-quality-skills",
-      "sourceType": "autoskills-registry",
-      "computedHash": "c184da724d1c61ad077f27418ea8e7e88fd54bcdf98165e18be7e4681cbd5e20"
+      "sourceType": "autoskills-registry"
     },
     "tailwind-css-patterns": {
+      "computedHash": "",
       "source": "giuseppe-trisciuoglio/developer-kit",
-      "sourceType": "autoskills-registry",
-      "computedHash": "8fd534b64b3f305ade80c207e2f9ba4338d5e409e355af9f724c36764b6709c1"
+      "sourceType": "autoskills-registry"
     },
     "typescript-advanced-types": {
+      "computedHash": "",
       "source": "wshobson/agents",
-      "sourceType": "autoskills-registry",
-      "computedHash": "5ca0e177c6aaaba1889255691224daafdb7d71f317cc70bede1590d3907ded42"
+      "sourceType": "autoskills-registry"
     }
-  }
+  },
+  "version": 2
 }
