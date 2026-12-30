@@ -2110,6 +2110,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
       general: {
         items: [
           {
+            title: 'HealthVietnam',
+            url: 'https://healthvietnam.com',
+            favicon: '/favicons/healthvietnam.webp',
+            tags: ['MCP', 'Healthcare', 'Free Tools'],
+          },
+          {
             title: 'BestJSON',
             url: 'https://bestjson.com/',
             favicon: '/favicons/bestjson.webp',
