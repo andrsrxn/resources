@@ -2110,6 +2110,12 @@ export const RESOURCES: Record<string, ResourceGroup> = {
       general: {
         items: [
           {
+            title: '12happy',
+            url: 'https://www.12hpy.com/free-uptime-monitoring',
+            favicon: '/favicons/12happy.webp',
+            tags: ['Uptime', 'Monitoring', 'Status page'],
+          },
+          {
             title: 'BestJSON',
             url: 'https://bestjson.com/',
             favicon: '/favicons/bestjson.webp',
